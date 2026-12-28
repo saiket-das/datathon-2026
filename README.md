@@ -1,4 +1,4 @@
-# UMDAC Datathon 2026 Â· Swift Payments Case (Preliminary Round)
+# UMDAC Datathon 2026 · Swift Payments Case (Preliminary Round)
 
 Private workspace for a 3-person team. Our task: **reverse-engineer the hidden rules Swift used to generate 10 million fake cross-border payments**, and present them as a dashboards PDF and a slide deck PDF.
 
@@ -31,11 +31,13 @@ docs/
   handoff.md                     role A frozen investigation, results and exact review commands
   01_project_in_simple_words.md   plain-language introduction
   02_competition_brief.md         one-page factual brief of the rules
+  09_c_investigation_handoff.md   C investigation scope, validation provenance and review handoff
   03_execution_plan.md            team strategy and timeline
   04_research_pathways.md         optional method ideas (non-binding)
   05_how_to_start.md              step-by-step guide: setup, working loop, schedule
   06_potential_agent_tools.md     optional AI coding-agent tooling reference (non-binding)
   07_setup_audit_handover.md      repository audit, setup changes and how they were verified
+  13_c_round2_progress.md        Round 2 search ledger, exposure and evidence levels
   08_b_routing_investigation.md   B's independent search ledger, frozen tests and review handoff
   12_b_round2_progress.md        Round2 B hypotheses, validation exposure and handoff
   11_a_round2_progress.md        Round 2 A progress, validation and submission impact
@@ -89,12 +91,18 @@ analysis/
     test_routing_research.py         dataset-independent research checks
     out/                            safe exploration/confirmation charts and Markdown tables
   30_parties_anomalies/    owner C
+    H-C01_duplicate_bursts.py  exact-context duplicate copy bursts
+    H-C02_romance_bursts.py    chronological, variable-amount romance bursts
+    test_burst_signatures.py  invented-data checks; no sponsor data
+    out/H-C0*_*.md, *.png     safe exploration/confirmation reports and charts
   40_g_adversarial/        owner G, isolated falsification scripts/ledger and local aggregate executor
     (each owner folder has out/ for charts)
 findings/
     H-A01_amount_kernel.md, H-A02_usd_rounding.md  A's frozen plans and results
   issues_log.md            data problems found and the decision taken for each
   hypotheses/              one file per hypothesis (tested, confirmed or rejected)
+    H-C01_duplicate_bursts.md  C's frozen duplicate-burst validation plan/results
+    H-C02_romance_bursts.md    C's frozen romance-burst validation plan/results
     H-A03_fx_country_classes.md  Round 2 frozen internal-validation design
     H-A04_fx_gap_residuals.md     Round 2 exploration and FX residual limitations
     H-A05_fx_repeat_classes.md    Round 2 tighter FX bound and prior exposure
